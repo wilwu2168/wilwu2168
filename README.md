@@ -13,7 +13,7 @@
 
 ## About
 
-Software engineer and recent UC Berkeley grad (CS & Math). I build backend systems and developer tooling, with a focus on making LLMs actually useful for working engineers: retrieval, code generation, and the infrastructure underneath.
+Software engineer and recent UC Berkeley grad (CS & Math).
 
 - Currently building a custom RAG system for code generation at **PlanMember**
 - Learning distributed systems and databases by building the pieces myself
@@ -24,9 +24,6 @@ Software engineer and recent UC Berkeley grad (CS & Math). I build backend syste
 **AI Infrastructure**
 RAG · Code generation · Semantic routing · LLM tooling
 
-**Systems**
-Load balancing · URL shortening at scale · SQL & data systems
-
 **Open Source**
 Fixing the tools I use · AI infra projects
 
@@ -36,19 +33,8 @@ Fixing the tools I use · AI infra projects
 *May 2026 — Present*
 Building an internal RAG-based code generation tool over codebases, documents, and policies, in an environment where AI IDEs aren't allowed.
 
-## Tech
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-<!-- Add only tools you genuinely use, e.g. TypeScript, Go, Docker, Redis. -->
 
 ## Open Source
 
 Contributing to AI infrastructure projects.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilwu2168&layout=compact&hide_border=true" alt="Top languages">
-</p>
 
