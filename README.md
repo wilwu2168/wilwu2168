@@ -15,24 +15,13 @@
 
 Software engineer and recent UC Berkeley grad (CS & Math).
 
-- Currently building a custom RAG system for code generation at **PlanMember**
-- Learning distributed systems and databases by building the pieces myself
-- Working toward open-source contributions in AI infrastructure
-
 ## Interests
 
-**AI Infrastructure**
-RAG · Code generation · Semantic routing · LLM tooling
-
-**Open Source**
-Fixing the tools I use · AI infra projects
+life 
 
 ## Experience
 
-**PlanMember** — Software Engineer
-*May 2026 — Present*
-Building an internal RAG-based code generation tool over codebases, documents, and policies, in an environment where AI IDEs aren't allowed.
-
+Software Engineer @ PlanMember Financial Corp
 
 ## Open Source
 
